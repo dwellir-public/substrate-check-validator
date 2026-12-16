@@ -25,7 +25,7 @@ It needs path to a yaml config file as argument.
  An example file is included in the repo (config.yml):
 
 **url**: Url to the RPC node endpoint to use for requests. Must be a websocket endpoint!  
-**slackApiToken**: OAuth Token for a Slack bot.  
+**slackApiToken**: OAuth token for your Slack bot. Leave this empty to disable Slack notifications.\
 **slackChannel**: The channel to send the notification to.  
 **validators**: List of validator addresses to check.
 
